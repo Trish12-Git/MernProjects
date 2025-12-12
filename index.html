@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!--The above line tells the browser that we writing in html-->
+<html lang="en"> 
+<!--this implies the content i am writing is in english-->
+<!--<html>=>The root element from where our project/file starts-->
+  <head>
+     <!-- It consists of:-
+     1.metadata
+     2.Title
+     3.All the non visible infos. -->
+    <meta charset="UTF-8" />
+    <!--This tells the browser that this page is written using UTF-8 encoding. Please read it that way.
+    Without it, some special characters (like é, ₹, —, ✓, or emojis 😊) might appear broken or as weird symbols.
+    With it, your page can display almost all languages and symbols correctly.-->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <!--This ensures that the webpage is displayed using the most upto date features/standards supported by browser(IE=Internet Explorer)-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--It controls how the webpage is visible in different browsers and screensize,webpage is diaplayed in a 1:1 screen-->
+    <!--content=>The value of the metadata-->
+    <!-- meta gives extra info about the webpage -->
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Welcome to Frontend</h1>
+    <h1>Hello Stu<br/>dents</h1>
+    <!--br tag is used for breaking the texts-->
+    <p1>Nice to meet you all!</p1>
+    <!--Whatever i write here is a comment-->
+    <!--Use upslash to get images-->
+    <!--Image tag-->
+    <img src="https://unsplash.com/photos/people-walk-across-a-metal-bridge-in-sunlight-BvCjKEtzdkk" alt="Alternative txt">
+    <!--image attribute
+    1.width
+    2.height
+    3.title-->
+    <img src="./img_1.jpg"alt="image_1" width="300" height="300">
+    <img src="./img_2.jpeg"alt="image_2" width="300" height="300">
+
+    <input type="color">
+    <p>This is a<b> bold text</b></p>
+    <p>This is an <i>italicized text</i></p><!--em is an alternative tage for italics.-->
+    <p>This is an <u>underlined text</u></p>
+    <p>This is a <big>big text</big></p>
+    <p>This is a <small>small text</small></p>
+    <!--Nested fonts:--->
+    <p>This is a <b><u><i>mixed text</i></u></b></p>
+    <!-- src=source -->
+    <a href="http://www.google.com">Google link here</a>
+    <!--used to create links-->
+    <div></div>
+    <ul>
+        <li>A</li>
+        <li>B</li>
+        <li>C</li>
+    </ul>
+    <!-- For bulletin list -->
+     <ol>
+        <li>A</li>
+        <li>B</li>
+        <li>C</li>
+    </ol>
+    <!--For ordered list-->
+    <!--Subscript(sub) and superscript(sup)-->
+    <p>(H<sub>2</sub>O)<sup>2</sup></p>
+    <p>e=mc<sup>2</sup></p>
+    <!--Attributes-->
+    <!--Gives additional info about the tag-->
+    <!--Like in the img tag we added infos of ht,wid,title-->
+    <input type="text" id="firstName" placeholder="Enter first name">
+    <div style="color:aqua; background-color:green">My first colored text</div>
+    <div class="my div"></div>
+    <ul>
+      <li data-animal-type="bird">owl</li>
+      <li data-animal-type="fish">salmon</li>
+      <li data-animal-type="insect">bug</li>
+    </ul>
+    <!--Div and span are same, it's just that span is an inline and div is a block container-->
+  </body>
+</html>

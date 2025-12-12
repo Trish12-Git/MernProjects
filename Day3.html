@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE_edge">
+        <meta name="viewport" content="width=device-width" initial-scale="1.0">
+        <title>Day 3-HTML</title>
+    </head>
+    <body>
+        <!--Attributes of form are:-
+        1.action(target location where we submit the data.)
+        2.method(get/post)
+        (inside brackets it can be small/capitalized ,doesnot matter)-->
+        <forms action="target_url" method="get">
+        <label for="email1">Email</label>
+        <input id="email1" type="email" placeholder="Eg:-trishasar6677@gmail.com"><!--Id is an unique identifier-->
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="password">
+        <label for="age">Age</label>
+        <input id="Age" type="number" min="18" max="90">
+        <button type="button">Submit</button>
+        <!--1.get:- here,whatever data we got from the user(email/password) is appended into the
+        base url(target_url) like request parameters and then sent as request
+            (suitable for fetching/retrieving the data.)
+            2.post:-Here no need of conversion,we directly send the data/add the data/append like registers
+            (suitable for sending large amounts of data/sensitive information like passwords)-->
+            
+        </forms>
+    </body>
+        </html>

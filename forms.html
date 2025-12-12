@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE_edge">
+        <meta name="viewport" content="width=device-width" initial-scale="1.0">
+        <title>document</title>
+    </head>
+        <body>
+            <!--Forms:-->
+            <!--An interactive feature used to take user inputs in a webpage-->
+            <!--There are crazy no of input types-->
+            <input type="text" placeholder="Firstname"/>
+            <input type="email"/>
+            <input type="password"/>
+            <input type="number"/>
+            <input type="radio"/>xyz
+            <input type="date"/>
+            <input type="range"/>
+            <input type="color"/>
+            <input type="checkbox"/>
+            <select>
+                <option>India</option>
+                <option>UAE</option>
+                <option>London</option>
+                <option>china</option>
+                <option>Singapore</option>
+            </select>
+            <!--The HTML <input> tag is not a container tag. It is an empty tag or self-closing tag.-->
+            <input type="button" value="button"/>
+            <!--Text area is for someone who wants to write multiple lines of text, it is expandable as well-->
+            <textarea rows="8" cols="10"></textarea>
+            <button>submit</button>
+            <br>
+            <br>
+            <h1>Feedback Form</h1>
+            <form method="post  ">
+            <div>
+            <label for="name">Name :</label><!--for is used as reference-->
+            <input id="name" type="text" minlength="3" maxlength="10"/>
+            </div>
+            <div>
+                <label for="portfolio">portfolio :</label>
+                <input id="portfolio" type="url"/>
+            </div>
+            <div>
+                <label for="favcolor">favcolor :</label>
+                <input id="color" type="color"/>
+            </div>
+            <div>
+                <label for="Likeness">Likeness :</label>
+                <input id="Likeness" type="range" min="1" max="100"/>
+            </div>
+            </form>
+        </body>
+</html>

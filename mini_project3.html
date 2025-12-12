@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible"content="IE_edge">
+    <meta name="viewport"content="width=device-width" initial-scale="1.0">
+    <body>
+        <title>Registration Form</title>
+        <form>
+          <table border="2">
+            <tr>
+              <td>First Name:</td>
+              <td><input type="text" placeholder="Trisha" name="First Name" required></td>
+            </tr>
+            <tr>
+              <td><label for="Last Name">Last Name:</label></td>
+              <td><input type="text" placeholder="Sarkar" name="Last Name" required></td>
+            </tr>
+            <tr>
+              <td>Age:</td>
+              <td><input type="number" placeholder="21" name="Age" minlength="18" maxlength="60" required></td>
+            </tr>
+            <tr>
+              <td><label for="email">Email:</label></td>
+              <td><input type="email" placeholder="trishx13@gmail.com" name="email" required></td>
+            </tr>
+            <tr>
+              <td>Gender:</td>
+              <td>
+                <!--Name attribute here ensures that only one option is selected-->
+                <label><input type="radio" name="Gender" value="male">Male</label>
+                <label><input type="radio" name="Gender" value="Female">Female</label>
+              </td>
+            </tr>
+            <tr>
+               <td><label for="DOB">DOB</label></td>
+               <td>
+                <label><input type="date" id="DOB" placeholder="dd/mm/yyyy" required></label>
+               </td>
+            </tr>
+            <tr>
+              <td><label for="Country">Country:</label></td>
+              <td>
+                <!--Multiple attribute is used to select multiple options-->
+                <select name="Country" id="Country" multiple>
+                  <option value="India">India</option>
+                  <option value="Singapore">Singapore</option>
+                  <option value="Australia">Australia</option>
+                  <option value="UAE">UAE</option>
+                  <option value="Ireland">Ireland</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td><label for="Interests">Interests</label></td>
+              <td>
+                <label for="Coding">
+                  <input type="checkbox" name="interests" value="Coding">Coding
+                </label>
+                <label for="FrontEnd">
+                  <input type="checkbox" name="interests" value="FrontEnd">FrontEnd
+                </label>
+                <label for="Backend">
+                  <input type="checkbox" name="interests" value="Backend">Backend
+                </label>
+                <label for="VLSI Designer">
+                  <input type="checkbox" name="interests" value="VLSI Designer">VLSI Designer
+                </label>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2"><button type="submit">Submit</button></td>
+            </tr>
+          </table>
+        </form>
+    </body>
+  </head>  
+</html>

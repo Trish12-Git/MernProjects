@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE_edge">
+        <meta name="viewport" content="width=device-width" initial-scale="1.0">
+        <title>document</title>
+    </head>
+    <body>
+        <!--#SEMANTIC TAGS:--->
+        <!--More structured and understandable than nested div tags-->
+        <header></header>
+        <nav></nav><!--Navigation links-->
+        <article></article>
+        <aside></aside>
+        <footer></footer>
+        <!--NON-SEMANTIC tags do not convey any infos about the role or the significance of the
+        content they contain.This makes it harder for the search engines and frontend developers
+        to understand and debug the code.Eg-tables,div,span-->
+        <!--Lists in HTML:--->
+        <!--Unordered Lists:--->
+        <h2>Unordered List:-</h2>
+        <ul>
+            <li>item 1</li>
+            <li>item 2</li>
+            <li>item 3</li>
+        </ul>
+        <!--Ordered Lists:--->
+        <h2>Ordered List:-</h2>
+        <ol>
+            <li>item 1</li>
+            <li>item 2</li>
+            <li>item 3</li>
+        </ol>
+        <!--Nested Lists:--->
+        <h2>Nested Lists:-</h2>
+        <ol>
+            <li>Order List item 1</li>
+            <li>Order List item 2</li>
+            <li>
+                <ul>
+                    <li>item 1</li>
+                    <li>item 2</li>
+                    <li>item 3</li>
+                </ul>
+            </li>
+        </ol>
+        <dl>
+            <dt>Definition Term/Description List</dt>
+            <dd>Definition Description</dd>
+            <dt>Trisha</dt>
+            <dd>Short and fulfilled Life</dd>
+            <dt>Hardik</dt>
+            <dd>Long and Happy Life</dd>
+        </dl>
+        <code>My name is Trisha Sarkar.</code>
+        <p>My name is Trisha Sarkar.</p>
+        <!--Media Tags:--->
+        <!--1.Image Tag
+            2.Audio Tag
+            3.Video Tag
+            4.Iframe Tag
+            5.Embed Tag(Not Done yet)-->
+            <!--Audio tag---1.Audio(nothing works) | 2.Audio controls(it adds the features like play,pause etc) | 3. Audio controls loop (same + once the audio finishes , it replays itself)-->
+            <audio controls>
+               <source src="link"/>
+            </audio>
+            <video width="400px" controls>
+                <source src="link"/>
+            </video>
+            <!--This is an example of youtube we can have other players as well ,just find the embed option and copy paste the link-->
+            <!--iframe is used to embed some kind of external data-->
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/gzmXpwF_MK4?si=EzJzfeUAlUOr_77Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <!--Tables-->
+            <!--It provides a structured layout to display data.-->
+            <br>
+            <table>
+                <tr>
+                <th>Name</th><!--Table Head-->
+                <th>Age</th>
+                </tr>
+                <tr><!--Table Row-->
+                    <td>Trisha</td><!--Table Data-->
+                    <td>21</td>
+                </tr>
+                <tr>
+                    <td>Hardik</td>
+                    <td>26</td>
+                </tr>
+                <tr>
+                    <td>Asmita</td>
+                    <td>20</td>
+                </tr>
+            </table>
+            <hr>
+            <table border="1">
+                <caption>Monthly Sales Report</caption>
+                <tr>
+                    <th>Product</th>
+                    <th>Units Sold</th>
+                    <th>Revenue</th>
+                </tr>
+                <tr>
+                    <td>Iphone 13</td>
+                    <td>4</td>
+                    <td>400000</td>
+                </tr>
+                <tr>
+                    <td>MackBook M4</td>
+                    <td>1</td>
+                    <td>100000</td>
+                </tr>
+            </table>
+            <hr>
+            <table border="1">
+                   <tr>
+                    <td rowspan="2">Cell 1</td>
+                    <td>Cell 2</td>
+                    <td>Cell 3</td>
+                   </tr>
+                   <tr>
+                    <td colspan="2">cell 4</td>
+                    <!--We can do rowspan and colspan together for a cell too-->
+                   </tr>
+            </table>
+            <hr>
+            <table border="1">
+                <thead>
+                    <th>header 1</th>
+                    <th>header 2</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>6</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                    <td>7</td>
+                    <td>8</td>
+                    </tr>
+                </tfoot>
+            </table>
+            <hr>
+            <table border="1">
+                <caption>Student Information</caption>
+                <tr>
+                    <td rowspan="6">Info</td>
+                    <td rowspan="2">Name</td>
+                    <td colspan="2">Address</td>
+                </tr>
+                <tr>
+                    <td>city</td>
+                    <td>house</td>
+                </tr>
+                <tr>
+                    <td>A</td>
+                    <td>Delhi</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td>B</td>
+                    <td>Mumbai</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>C</td>
+                    <td>Kolkata</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <td>D</td>
+                    <td>Pune</td>
+                    <td>4</td>
+                </tr>
+            </table>
+    </body>
+</html>
